@@ -1,0 +1,9 @@
+# Store cached BEQ catalogue on microSD (/mnt/mmcblk0p1) or /tmp if no SD card is inserted
+configPath: /tmp/ezbeq
+port: 8080
+
+devices:
+  main:
+    type: minidsp
+    # Connects directly to minidspd HTTP API running on localhost:5380
+    url: http://127.0.0.1:5380
