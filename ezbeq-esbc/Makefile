@@ -20,7 +20,7 @@ define Package/ezbeq-esbc
   SECTION:=sound
   CATEGORY:=Sound
   TITLE:=Bass EQ loader service for miniDSP and HT processors
-  URL:=https://github.com
+  URL:=https://github.com/sirjaymz/openwrt/tree/main/ezbeq-esbc
   DEPENDS:= \
 	+python3-light \
 	+python3-asyncio \
