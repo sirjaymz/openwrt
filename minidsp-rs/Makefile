@@ -20,8 +20,9 @@ PKG_BUILD_DEPENDS:=rust/host
 ## PKG_BUILD_PARALLEL:=1
 
 define Package/minidsp-rs
-  CATEGORY:=Multimedia
-  TITLE:=minidsp-rs
+  SECTION:=sound
+  CATEGORY:=Sound
+  TITLE:=alternative control software for certain MiniDSP products.
   DEPENDS:=$(RUST_ARCH_DEPENDS)
   URL:=https://github.com/sirjaymz/openwrt/minidsp-rs
 endef
