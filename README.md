@@ -23,4 +23,4 @@ A simple front-end text editor written by claude for OpenWrt's LuCI web interfac
 
 
 luci-app-ezbeq-esbc
-A simple front-end text editor written by claude for OpenWrt's LuCI web interface to allow end-users to edit the ezbeq.toml file needed by ezbeq.
+A simple front-end text editor written by claude for OpenWrt's LuCI web interface to allow end-users to edit the ezbeq.yml file needed by ezbeq.
