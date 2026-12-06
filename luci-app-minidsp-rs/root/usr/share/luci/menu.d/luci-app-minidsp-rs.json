@@ -1,0 +1,8 @@
+{
+  "admin/services/minidsp": {
+    "title": "minidsp-rs - edit config.toml ",
+    "order": 90,
+    "action": { "type": "view", "path": "minidsp/config" },
+    "depends": { "acl": [ "luci-app-minidsp-rs" ] }
+  }
+}

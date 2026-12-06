@@ -35,6 +35,28 @@ define Package/minidsp-rs/description
   custom DIY audio projects.
 endef
 
+
+## $(1) represents the package's temporary installation root.
+## $(INSTALL_BIN) installs executable files.
+## $(INSTALL_DATA) installs configuration and other non-executable files.
+## $(INSTALL_DIR) creates destination directorie
+
+## Define where the package files need to go...  This is not ready...
+#define Package/minidsp-rs/install
+#	$(INSTALL_DIR) $(1)/usr/bin
+#	$(INSTALL_BIN) ./files/minidspd $(1)/usr/bin/minidspd
+#
+#	$(INSTALL_DIR) $(1)/etc/init.d
+#	$(INSTALL_BIN) ./files/minidspd.init $(1)/etc/init.d/minidspd
+#
+#	$(INSTALL_DIR) $(1)/etc/minidsp
+#	$(INSTALL_DATA) ./files/minidspd.config $(1)/etc/minidsp/config
+#
+#	$(INSTALL_DIR) $(1)/etc/minidsp/presets
+#	$(INSTALL_DATA) ./files/minidsp/presets/default.json $(1)/etc/minidsp/presets/default.json
+#endef
+
+
 include $(INCLUDE_DIR)/package.mk
 include $(INCLUDE_DIR)/host-build.mk
 ## include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk

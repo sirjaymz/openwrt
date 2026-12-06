@@ -1,0 +1,10 @@
+{
+  "luci-app-minidsp-rs": {
+    "description": "Edit minidsp-rs config.toml and restart the service",
+    "read":  { "file": { "/etc/minidsp/config.toml": [ "read" ] } },
+    "write": { "file": {
+      "/etc/minidsp/config.toml": [ "write" ],
+      "/etc/init.d/minidsp": [ "exec" ]
+    }}
+  }
+}
