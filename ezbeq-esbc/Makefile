@@ -35,7 +35,8 @@ define Package/ezbeq-esbc
 	+python3-psutil \
 	+python3-brotli \
 	+python3-zstd \
-	+ca-bundle
+	+ca-bundle \
+	+minidsp-rs
 endef
 
 define Package/ezbeq-esbc/description
