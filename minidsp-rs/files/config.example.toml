@@ -3,16 +3,20 @@
 #
 # A default HTTP server is exposed via a unix socket at /tmp/minidsp.sock
 
-# If desired, an api can be exposed over the local network
+# If set, the daemon will ignore network broadcasts for discovering devices, which can be inconvenient when dealing with complex multi-device setups
+# The desired remote devices can then be manually added using `[[static_device]]` sections
+# ignore_advertisements = true
 
-#[http_server]
-#bind_address = "127.0.0.1:5380"
+
+# If desired, an api can be exposed over the local network
+[http_server]
+bind_address = "127.0.0.1:5380"
 # Replace the previous line by this one in order to allow connections from other hosts
 # bind_address = "0.0.0.0:5380"
 
 # TCP servers can be setup to support using the native "plugin" apps to manage the device
-#[[tcp_server]]
-#bind_address = "127.0.0.1:5333"
+[[tcp_server]]
+bind_address = "127.0.0.1:5333"
 # Replace the previous line by this one in order to use the plugin app from another machine
 # bind_address = "0.0.0.0:5333"
 
@@ -47,32 +51,3 @@
 #
 # [[static_device]]
 # url = "mock:?serial=922222"
-# If desired, an api can be exposed over the local network
-[http_server]
-#bind_address = "127.0.0.1:5380"
-# Replace the previous line by this one in order to allow connections from othe$
-bind_address = "0.0.0.0:5380"
-#device_serial = 907272
-
-#bind_address = "127.0.0.1:5381"
-# Replace the previous line by this one in order to allow connections from othe$
-# bind_address = "0.0.0.0:5381"
-#device_serial = 906500
-
-
-# TCP servers can be setup to support using the native "plugin" apps to manage $
-[[tcp_server]]
-bind_address = "192.168.100.1:5333"
-# modify to your serial number
-device_serial = 907272
-advertise = { ip = "192.168.100.1", name = "Minidsp2x4HD" }
-
-# [[tcp_server]]
-# bind_address = "192.168.192.72:5333"
-# device_serial = 906500
-# advertise = { ip = "192.168.192.72", name = "PA460's & Row1 & Row2" }
-
-# [[tcp_server]]
-# bind_address = "192.168.192.73:5333"
-# device_serial = 918822
-# advertise = { ip = "192.168.192.73", name = "Klipsch 12's" }
