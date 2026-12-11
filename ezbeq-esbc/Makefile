@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ezbeq-esbc
 PKG_VERSION:=2.13.5
-PKG_RELEASE:=2
+PKG_RELEASE:=3
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/3ll3d00d/ezbeq.git
 PKG_SOURCE_VERSION:=415ec834649c80615a2fbd82bc43cb4bb90e3349
@@ -36,6 +36,8 @@ define Package/ezbeq-esbc
 	+python3-brotli \
 	+python3-zstd \
 	+ca-bundle \
+	+python3-attrs \
+	+python3-hyperlink \
 	+minidsp-rs
 endef
 
@@ -56,13 +58,11 @@ PURE_PY_DEPS:= \
 	"plumbum>=1.8.1,<3.0" \
 	"autobahn>=24.4.2,<27.0" \
 	"txaio>=23.1.1" \
-	"hyperlink>=21.0.0" \
 	"semver>=3.0.0,<4.0" \
 	"flask-restx>=1.3.0,<2.0" \
 	"aniso8601>=9.0.0" \
 	"jsonschema>=4.0.0,<4.18.0" \
 	"pyrsistent>=0.19.0" \
-	"attrs>=22.2.0" \
 	"prometheus-client>=0.17.1,<1.0"
 
 define Build/Compile

@@ -1,0 +1,2 @@
+# These are the items that are minidsp WI-DG specific, such as the GPIO to LED and recovery methods in the OG firmware.
+# Also, the password recovery method. 
