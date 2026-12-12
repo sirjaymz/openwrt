@@ -4,10 +4,12 @@ START=95
 STOP=10
 USE_PROCD=1
 
+SERVICE_NAME="ezbeq"
 PROG=/usr/bin/ezbeq
 CONF=/etc/ezbeq/ezbeq.yml
 
 start_service() {
+	procd_set_param env EZBEQ_CONFIG_HOME=/etc/ezbeq
 	mkdir -p /tmp/ezbeq
 	procd_open_instance
 	procd_set_param command "$PROG" -c "$CONF"
