@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ezbeq-esbc
 PKG_VERSION:=2.13.5
-PKG_RELEASE:=5
+PKG_RELEASE:=6
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/3ll3d00d/ezbeq.git
 PKG_SOURCE_VERSION:=415ec834649c80615a2fbd82bc43cb4bb90e3349
@@ -10,6 +10,7 @@ PKG_MIRROR_HASH:=a97ced05602e6ce5242264bc90662a073b6415864f01893f025d67c74cdb01c
 PYTHON3_PKG_BUILD_VARS:=SETUPTOOLS_SCM_PRETEND_VERSION=$(PKG_VERSION)
 PYTHON3_PKG_WHEEL_NAME:=ezbeq
 
+PKGARCH:=all
 PKG_LICENSE:=MIT
 PKG_MAINTAINER:=sirjaymz@gmail.com
 
@@ -114,7 +115,7 @@ define Py3Package/ezbeq-esbc/install
 	$(INSTALL_DIR) $(1)/.ezbeq
 	$(INSTALL_CONF) ./files/ezbeq.yml $(1)/.ezbeq/ezbeq.yml
 	$(INSTALL_DATA) ./files/ezbeq.example.wildwoodredeux.yml $(1)/.ezbeq/ezbeq.example.wildwoodredeux.yml
-	
+
 
 	$(INSTALL_DIR) $(1)/etc/init.d
 	$(INSTALL_BIN) ./files/ezbeq.init $(1)/etc/init.d/ezbeq

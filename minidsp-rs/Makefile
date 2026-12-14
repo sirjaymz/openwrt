@@ -12,7 +12,8 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=minidsp-rs
 PKG_VERSION:=0.1.12
-PKG_RELEASE:=6
+PKG_RELEASE:=7
+PKGARCH:=all
 
 # Tarball unpacks to minidsp-rs-$(PKG_VERSION), which is the default
 # PKG_BUILD_DIR, so do NOT override PKG_BUILD_DIR.
