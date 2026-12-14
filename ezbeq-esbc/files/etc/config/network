@@ -1,0 +1,18 @@
+config interface 'loopback'
+        option device 'lo'
+        option proto 'static'
+        list ipaddr '127.0.0.1/8'
+
+config globals 'globals'
+        option dhcp_default_duid '00045b8715649d7942b48e2befa494a27754'
+        option ula_prefix 'fde9:b718:d0ee::/48'
+
+config device
+        option name 'br-lan'
+        option type 'bridge'
+        list ports 'eth0'
+
+config interface 'lan'
+        option device 'br-lan'
+        option proto 'dhcp'
+        option ip6assign '60'

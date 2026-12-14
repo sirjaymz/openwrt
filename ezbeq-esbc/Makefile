@@ -49,7 +49,7 @@ define Package/ezbeq-esbc/description
 endef
 
 define Package/ezbeq-esbc/conffiles
-/etc/ezbeq/ezbeq.yml
+	/.ezbeq/ezbeq.yml
 endef
 
 # Tell OpenWrt python3-package.mk not to fail on missing host-side pip dependencies
@@ -110,8 +110,9 @@ define Py3Package/ezbeq-esbc/install
 		python3 -m zipfile -e "$$$$whl" $(1)$(PYTHON3_PKG_DIR)/; \
 	done
 	$(CP) $$$$(find $(PKG_BUILD_DIR)/ijson-src -type d -name ijson -path '*/ijson-*' | head -n1) $(1)$(PYTHON3_PKG_DIR)/
-	$(INSTALL_DIR) $(1)/etc/ezbeq
-	$(INSTALL_CONF) ./files/ezbeq.yml $(1)/etc/ezbeq/ezbeq.yml
+	
+	$(INSTALL_DIR) $(1)/.ezbeq
+	$(INSTALL_CONF) ./files/ezbeq.yml $(1)/.ezbeq/ezbeq.yml
 
 	$(INSTALL_DIR) $(1)/etc/init.d
 	$(INSTALL_BIN) ./files/ezbeq.init $(1)/etc/init.d/ezbeq
