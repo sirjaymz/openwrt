@@ -3,14 +3,14 @@
     "description": "Edit ezbeq.yml and control the ezbeq service",
     "read": {
       "file": {
-        "/etc/ezbeq/ezbeq.yml": [ "read" ],
-        "/etc/ezbeq/ezbeq.yml.bak": [ "read" ]
+        "/.ezbeq/ezbeq.yml": [ "read" ],
+        "/./ezbeq/ezbeq.yml.bak": [ "read" ]
       }
     },
     "write": {
       "file": {
-        "/etc/ezbeq/ezbeq.yml": [ "write" ],
-        "/etc/ezbeq/ezbeq.yml.bak": [ "write" ],
+        "/.ezbeq/ezbeq.yml": [ "write" ],
+        "/.ezbeq/ezbeq.yml.bak": [ "write" ],
         "/etc/init.d/ezbeq": [ "exec" ]
       }
     }

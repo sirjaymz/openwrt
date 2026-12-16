@@ -3,7 +3,7 @@
 'require fs';
 'require ui';
 
-const CFG = '/etc/ezbeq/ezbeq.yml';
+const CFG = '/.ezbeq/ezbeq.yml';
 const BAK = CFG + '.bak';
 const SVC = '/etc/init.d/ezbeq';
 

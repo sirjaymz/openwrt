@@ -4,6 +4,7 @@
 'require ui';
 
 const CFG = '/etc/minidsp/config.toml';
+const BAK = CFG + '.bak';
 const SVC = '/etc/init.d/minidsp';
 
 return view.extend({
