@@ -1,5 +1,9 @@
-Dec.15.2026
+minidsp-rs changelog on Openwrt
+
 PKG_8
+Dec.15.2026
+
+Created dev branch in github to test development builds.
 
 Created Makefile.changelog.md
 Updated PKG license from MIT to Apache 2.0 to follow the upstream minidsp-rs official release from mrene
@@ -7,6 +11,7 @@ Updated PKG license from MIT to Apache 2.0 to follow the upstream minidsp-rs off
 Most items changed with claude.ai assistance/reviewed
 Added ARCH selection based on Openwrt's triple target.
     Using a Virtualbox for testing, previous versions were getting specific to x86_64, which is only a test platform to ensure things work, editable, start during boot, etc. However, it became apparent it was getting to specific for the test platform and losing sight of the cross-compiling aspect needed for Openwrt. 
+    Added the ifeq sections to allow for multi-target, though, initial target is the miniDSP WI-DG, mipsel_24kc_musl for the MediaTek 7688.
 
 removed PKGARCH:=all - this conflicted with selection of architecture selected.
 

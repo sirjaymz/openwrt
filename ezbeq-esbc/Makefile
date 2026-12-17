@@ -12,6 +12,7 @@ PYTHON3_PKG_WHEEL_NAME:=ezbeq
 
 PKGARCH:=all
 PKG_LICENSE:=MIT
+PKG_LICENSE_FILES:=LICENSE
 PKG_MAINTAINER:=sirjaymz@gmail.com
 
 include $(INCLUDE_DIR)/package.mk
