@@ -49,5 +49,5 @@ bind_address = "127.0.0.1:5333"
 # [[static_device]]
 # url = "mock:?serial=911111&response_delay=50"
 #
-# [[static_device]]
-# url = "mock:?serial=922222"
+[[static_device]]
+url = "mock:?serial=922222"
