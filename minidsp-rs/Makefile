@@ -15,7 +15,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=minidsp-rs
 PKG_VERSION:=0.1.12
-PKG_RELEASE:=8
+PKG_RELEASE:=10
 
 # Tarball unpacks to minidsp-rs-$(PKG_VERSION), which is the default
 # PKG_BUILD_DIR, so do NOT override PKG_BUILD_DIR.
@@ -174,7 +174,8 @@ define Package/minidsp-rs/install
 		$(INSTALL_BIN) ./files/minidspd.init $(1)/etc/init.d/minidspd;)
 	$(if $(wildcard ./files/config.toml), \
 		$(INSTALL_DIR) $(1)/etc/minidsp; \
-		$(INSTALL_CONF) ./files/config.toml $(1)/etc/minidsp/config.toml;)
+		$(INSTALL_CONF) ./files/config.toml $(1)/etc/minidsp/config.toml; \
+		$(INSTALL_CONF) ./files/config.toml $(1)/etc/minidsp/config.toml.bak;)
 endef
 
 $(eval $(call BuildPackage,minidsp-rs))

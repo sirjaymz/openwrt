@@ -115,7 +115,8 @@ define Py3Package/ezbeq-esbc/install
 	
 	$(INSTALL_DIR) $(1)/.ezbeq
 	$(INSTALL_CONF) ./files/ezbeq.yml $(1)/.ezbeq/ezbeq.yml
-	$(INSTALL_DATA) ./files/ezbeq.example.wildwoodredeux.yml $(1)/.ezbeq/ezbeq.example.wildwoodredeux.yml
+	$(INSTALL_CONF) ./files/ezbeq.yml $(1)/.ezbeq/ezbeq.yml.bak
+	$(INSTALL_DATA) ./files/ezbeq.example.wwr.yml $(1)/.ezbeq/ezbeq.example.wwr.yml
 
 
 	$(INSTALL_DIR) $(1)/etc/init.d
