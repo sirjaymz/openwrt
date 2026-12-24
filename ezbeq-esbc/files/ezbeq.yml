@@ -6,4 +6,5 @@ devices:
     exe: minidsp
     options: ''
     type: minidsp
+    device_type: 24HD
 port: 8080

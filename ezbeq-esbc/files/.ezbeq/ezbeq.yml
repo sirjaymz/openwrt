@@ -1,0 +1,10 @@
+accessLogging: false
+debugLogging: false
+devices:
+  dsp1:
+    cmdTimeout: 10
+    exe: minidsp
+    options: ''
+    type: minidsp
+    device_type: 24HD
+port: 8080
