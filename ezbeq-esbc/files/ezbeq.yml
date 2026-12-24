@@ -1,5 +1,5 @@
 accessLogging: false
-debugLogging: true
+debugLogging: false
 devices:
   dsp1:
     cmdTimeout: 10

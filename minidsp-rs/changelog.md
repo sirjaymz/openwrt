@@ -4,6 +4,7 @@ PKG_10
 Dec.18.2026
 
 Renamed config.example.wildwoodredeux.toml to config.example.wwr.toml for brevity
+fixed minidspd.init to remove broken service stop and service restart. procd handles normally. 
 
 
 PKG_9
