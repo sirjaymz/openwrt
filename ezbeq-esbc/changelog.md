@@ -1,6 +1,16 @@
 changelog.md ezbeq-esbc
 
-Dec.25.2026
+Dec.25.2026 ~1:30p -6UTC
+PKG_9
+
+Removed - Pre-Seeded Database - No matter what I tried, it still takes the system 20-30 minutes to process all the entries anyway.
+Removed from Makefile
+	$(INSTALL_DATA) ./files/.ezbeq/database.json $(1)/.ezbeq/database.json
+    $(INSTALL_DATA) ./files/.ezbeq/ezbeq.db  $(1)/.ezbeq/ezbeq.db
+    $(INSTALL_DATA) ./files/.ezbeq/version.txt  $(1)/.ezbeq/version.txt
+    Files deleted - 24mb.apk file back down to reasonable 6.4mb    
+
+Dec.25.2026 ~10a
 PKG_8
 
 New - Created a Script to intial setup. Need to create a process flow with flag files. allot more to do on this.

@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ezbeq-esbc
 PKG_VERSION:=2.13.5
-PKG_RELEASE:=8
+PKG_RELEASE:=9
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/3ll3d00d/ezbeq.git
 PKG_SOURCE_VERSION:=415ec834649c80615a2fbd82bc43cb4bb90e3349
@@ -117,9 +117,7 @@ define Py3Package/ezbeq-esbc/install
 	$(INSTALL_CONF) ./files/.ezbeq/ezbeq.yml $(1)/.ezbeq/ezbeq.yml
 	$(INSTALL_CONF) ./files/.ezbeq/ezbeq.yml $(1)/.ezbeq/ezbeq.yml.bak
 	$(INSTALL_DATA) ./files/.ezbeq/ezbeq.example.wwr.yml $(1)/.ezbeq/ezbeq.example.wwr.yml
-	$(INSTALL_DATA) ./files/.ezbeq/database.json $(1)/.ezbeq/database.json
-	$(INSTALL_DATA) ./files/.ezbeq/ezbeq.db  $(1)/.ezbeq/ezbeq.db
-	$(INSTALL_DATA) ./files/.ezbeq/version.txt  $(1)/.ezbeq/version.txt
+
 
 
 	$(INSTALL_DIR) $(1)/etc/init.d
